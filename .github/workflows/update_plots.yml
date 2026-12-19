@@ -1,0 +1,34 @@
+name: Generate and Save Plots
+
+on:
+  workflow_dispatch: # Позволяет запускать вручную кнопкой на сайте GitHub
+  # schedule:
+  #   - cron: '0 12 * * *' # Или по расписанию, например, каждый день в 12:00
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }} # Дает права на запись в репозиторий
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: pip install pandas numpy matplotlib
+
+      - name: Run analysis script
+        run: python 1_exploratory_analysis.py # Ваш скрипт должен содержать plt.savefig()
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add Figures/
+          git commit -m "Auto-update plots [skip ci]" || echo "No changes to commit"
+          git push
