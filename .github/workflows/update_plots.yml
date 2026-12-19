@@ -23,7 +23,7 @@ jobs:
         run: pip install pandas numpy matplotlib
 
       - name: Run analysis script
-        run: python 1_exploratory_analysis.py # Ваш скрипт должен содержать plt.savefig()
+        run: python Scripts/1_exploratory_analysis.py # Ваш скрипт должен содержать plt.savefig()
 
       - name: Commit and push changes
         run: |
