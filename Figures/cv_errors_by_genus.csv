@@ -1,0 +1,35 @@
+﻿род,число ошибок,всего геномов,association
+Endozoicomonas,3,4,"culturable symbiont of stony corals of the genus Acropora; symbiont of marine sponges and corals (isolated from the sponge Haliclona sp.), culturable; symbiont of reef-building corals (Montipora spp.), isolated from coral tissue, culturable; symbiont of the octocoral Plexaura sp., culturable"
+Acholeplasma,2,2,cell wall-less parasite of vertebrates; extracellular parasite of goats and sheep (infectious keratoconjunctivitis)
+Liberibacter,2,2,"obligate pathogen of citrus (huanglongbing), lives in the phloem and in the psyllid vector; obligate pathogen of solanaceous plants (zebra chip disease), lives in the phloem and in the psyllid vector (second species)"
+Arsenophonus,2,2,"reproductive symbiont (son killer) of the wasp Nasonia vitripennis, lives in host cells; reproductive symbiont of the honey bee Apis mellifera, lives in host cells"
+Bordetella,2,3,extracellular pathogen of mammals (kennel cough; third species); extracellular pathogen of the human respiratory tract (second species); extracellular pathogen of the human respiratory tract (whooping cough)
+Bartonella,2,3,"facultative intracellular pathogen of humans (Carrion disease), sand fly-borne (third species); facultative intracellular pathogen of humans (cat-scratch disease), lives in erythrocytes of the cat reservoir; facultative intracellular pathogen of humans (trench fever), louse-borne (second species)"
+Candidatus Endolissoclinum,2,2,"symbiont of the ascidian Lissoclinum patella (second strain); symbiont of the ascidian Lissoclinum patella, intracellular in tunic blood cells"
+Candidatus Entotheonella,2,2,"filamentous symbiont of the sponge Theonella swinhoei (second species); filamentous symbiont of the sponge Theonella swinhoei, living in the mesohyl and in sponge cells, not cultivable"
+Candidatus Thiosymbion,2,2,chemoautotrophic ectosymbiont of the gutless marine nematode Catanema sp. (second species); chemoautotrophic ectosymbiont under the cuticle of the gutless marine nematode Laxus oneistus
+Brucella,2,2,facultative intracellular pathogen of cattle and humans (second species); facultative intracellular pathogen of ruminants and humans (brucellosis)
+Teredinibacter,2,2,"gill symbiont of shipworms, culturable and found outside the host; symbiont of shipworms (second species of the genus), culturable"
+Legionella,2,6,facultative intracellular bacterium in amoebae; facultative intracellular bacterium in amoebae and macrophages (Legionnaires' disease); facultative intracellular bacterium in amoebae and macrophages (second strain); facultative intracellular bacterium in amoebae and macrophages (third strain); facultative intracellular bacterium: grows in freshwater amoebae and in human macrophages (Legionnaires' disease)
+Photorhabdus,2,2,"symbiont of entomopathogenic nematodes (Heterorhabditis), pathogenic to insects, culturable; symbiont of entomopathogenic nematodes that also infects humans (second species)"
+Acidithiobacillus,1,2,free-living acidophilic iron-oxidizing bacterium; free-living acidophilic sulfur-oxidizing bacterium (second species)
+Candidatus Cenarchaeum,1,1,archaeal symbiont of the marine sponge Axinella mexicana
+Candidatus Endoriftia,1,1,"chemoautotrophic symbiont of the giant tube worm Riftia pachyptila, housed in trophosome bacteriocytes"
+Candidatus Atelocyanobacterium,1,2,"diazotrophic cyanobacterium (UCYN-A2) living in the haptophyte Braarudosphaera bigelowii (second lineage); unicellular diazotrophic cyanobacterium (UCYN-A), symbiont of haptophytes and diatoms with a free-living stage"
+Aliivibrio,1,1,"luminous symbiont of the light organ of the bobtail squid, culturable and abundant in seawater"
+Candidatus Stammera,1,1,"gut symbiont of the tortoise beetle Cassida rubiginosa, lives in a specialized organ"
+Candidatus Ruthturnera,1,1,"chemoautotrophic symbiont of the vesicomyid clam Calyptogena magnifica, intracellular in gill bacteriocytes"
+Candidatus Riesia,1,1,"primary nutritional endosymbiont of the human body louse Pediculus humanus humanus, lives in bacteriocytes"
+Candidatus Phycosocius,1,2,ectosymbiont living on the surface of the colonial green alga Botryococcus braunii from a freshwater lake; ectosymbiont living on the surface of the colonial green alga Botryococcus braunii from a freshwater lake (second species)
+Candidatus Pelagibacter,1,1,free-living marine SAR11 bacterium with a streamlined genome
+Candidatus Ishikawella,1,1,"gut symbiont of the stinkbug Megacopta punctatissima, lives in the crypts of the midgut caeca"
+Chlamydia,1,7,"obligate intracellular pathogen of birds (psittacosis); obligate intracellular pathogen of guinea pigs (conjunctivitis); obligate intracellular pathogen of human epithelial cells (lymphogranuloma venereum); obligate intracellular pathogen of human epithelial cells (trachoma, urogenital infections); obligate intracellular pathogen of mice; obligate intracellular pathogen of ruminants (enzootic abortion); obligate intracellular pathogen of the human respiratory epithelium"
+Candidatus Tectiglobus,1,1,"diazotrophic symbiont (Rhizobiales) of the diatom Haslea spp., fixes nitrogen for the host"
+Idiomarina,1,1,free-living marine gammaproteobacterium from a hydrothermal field
+Gilliamella,1,1,gut symbiont of the honey bee Apis mellifera
+Candidatus Williamhamiltonella,1,1,facultative defensive endosymbiont of the pea aphid Acyrthosiphon pisum
+Nanoarchaeum,1,1,archaeal symbiont living on the surface of the archaeon Ignicoccus hospitalis
+Oceanicaulis,1,1,free-living marine alphaproteobacterium
+Nitrosococcus,1,1,free-living marine ammonia-oxidizing bacterium
+Prochloron,1,1,"obligate photosynthetic ectosymbiont in the tunic of didemnid ascidians, not cultivable"
+Wolbachia,1,6,"reproductive endosymbiont (wAlbB) of the mosquito Aedes albopictus, lives in host cells; reproductive endosymbiont (wBm) of the filarial nematode Brugia malayi, lives in host cells; reproductive endosymbiont (wHa) of Drosophila simulans, lives in host cells; reproductive endosymbiont (wMel) of Drosophila melanogaster, lives in host cells including the germ line; reproductive endosymbiont (wNo) of Drosophila simulans, lives in host cells; reproductive endosymbiont (wPip) of the mosquito Culex quinquefasciatus, lives in host cells"
